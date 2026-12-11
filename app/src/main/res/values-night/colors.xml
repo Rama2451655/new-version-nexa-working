@@ -1,0 +1,15 @@
+<resources>
+    <color name="md_primary">#A5C8FF</color>
+    <color name="md_on_primary">#00315E</color>
+    <color name="md_primary_container">#0B4A87</color>
+    <color name="md_on_primary_container">#D3E4FF</color>
+    <color name="md_secondary">#BBC7DB</color>
+    <color name="md_on_secondary">#253140</color>
+    <color name="md_secondary_container">#3B4858</color>
+    <color name="md_on_secondary_container">#D7E3F8</color>
+    <color name="md_error_container">#93000A</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+    <color name="page_bg">#0F1317</color>
+    <color name="card_bg">#1A1F25</color>
+    <color name="divider">#33FFFFFF</color>
+</resources>
